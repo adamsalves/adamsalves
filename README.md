@@ -22,9 +22,9 @@ Mapa colaborativo para ciclistas de São Paulo: encontre grupos de pedal por reg
 Jogo retro arcade 8-bit: colete moedas, desvie de espectros e avance de fase. Física arcade, áudio chiptune gerado via Web Audio API e efeitos CRT na tela.
 [jogar](https://phantom-collector.netlify.app/) · [código](https://github.com/adamsalves/phantom-collector)
 
-**[🃏 Vue Planning Poker](https://planningpvoker.netlify.app/)** — `Vue 3`
+**[🃏 Vue Planning Poker](https://planningpvoker.netlify.app)** — `Vue 3`
 Planning poker em tempo real para times ágeis: mesa interativa com votação ao vivo via WebSockets, baralhos customizáveis, estatísticas de consenso e histórico com gráficos.
-[código](https://github.com/adamsalves/planning-pvoker)
+[ver projeto](https://planningpvoker.netlify.app) · [código](https://github.com/adamsalves/planning-pvoker)
 
 <!--
 **adamsalves/adamsalves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
