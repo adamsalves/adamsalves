@@ -26,6 +26,10 @@ Jogo retro arcade 8-bit: colete moedas, desvie de espectros e avance de fase. F�
 Planning poker em tempo real para times ágeis: mesa interativa com votação ao vivo via WebSockets, baralhos customizáveis, estatísticas de consenso e histórico com gráficos.
 [ver projeto](https://planningpvoker.netlify.app) · [código](https://github.com/adamsalves/planning-pvoker)
 
+**[🖥️ Terminal Mono](https://adamsalves.github.io/terminal-mono/)** — `Hugo / Golang`
+Tema dark e monoespaçado para portfólio e blog: hero com terminal animado, cards em estilo repositório, posts bilíngues, cinco paletas e saída para answer engines (llms.txt, JSON-LD, robots.txt). Sem JavaScript de terceiros — e sem nenhuma requisição externa. Publicado sob licença MIT.
+[demo](https://adamsalves.github.io/terminal-mono/) · [código](https://github.com/adamsalves/terminal-mono)
+
 <!--
 **adamsalves/adamsalves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
