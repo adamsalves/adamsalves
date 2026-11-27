@@ -18,7 +18,7 @@ Especializado em **React** e **Vue.js** com **TypeScript**, com histórico de re
 Mapa colaborativo para ciclistas de São Paulo: encontre grupos de pedal por região, dia, horário, nível e ritmo num mapa interativo. Migrado para Nuxt 3 com redesign *wayfinding* e dois temas (claro/escuro).
 [ver projeto](https://pedalasampa.netlify.app) · [código](https://github.com/adams-alves-dev/pedala-sampa)
 
-**[📊 Predict Flow](https://github.com/adamsalves/predict-flow)** — `Python` / `FastAPI` / `Angular` /`TypeScript`
+**[📊 Predict Flow](https://github.com/adamsalves/predict-flow)** — `Python` / `FastAPI` / `ML` / `Angular` / `TypeScript`
 Churn Intelligence Platform: predição de churn em tempo real com FastAPI + scikit-learn, dashboard Angular e PostgreSQL
 [código](https://github.com/adamsalves/predict-flow)
 
