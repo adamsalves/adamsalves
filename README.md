@@ -5,7 +5,7 @@ Especializado em **React** e **Vue.js** com **TypeScript**, com histórico de re
 
 - 🛠 **Trabalho com:** React, Vue.js 3, TypeScript, Next.js, Nuxt, React Native, Node.js, Design Systems e Micro Front-ends
 - 🧪 **Testes:** Jest e Testing Library
-- 🌱 **Atualmente aprendendo:** Golang
+- 🌱 **Atualmente aprendendo:** Golang, Python
 - 🌎 De **São Paulo, SP — Brasil**
 - ⚡ **Meu site:** https://adamsalves.dev
 - 💬 **Bora trocar uma ideia:** [LinkedIn](https://linkedin.com/in/adams-alves) · [me@adamsalves.dev](mailto:me@adamsalves.dev)
@@ -18,9 +18,9 @@ Especializado em **React** e **Vue.js** com **TypeScript**, com histórico de re
 Mapa colaborativo para ciclistas de São Paulo: encontre grupos de pedal por região, dia, horário, nível e ritmo num mapa interativo. Migrado para Nuxt 3 com redesign *wayfinding* e dois temas (claro/escuro).
 [ver projeto](https://pedalasampa.netlify.app) · [código](https://github.com/adams-alves-dev/pedala-sampa)
 
-**[👻 Phantom: The Collector](https://phantom-collector.netlify.app/)** — `TypeScript`
-Jogo retro arcade 8-bit: colete moedas, desvie de espectros e avance de fase. Física arcade, áudio chiptune gerado via Web Audio API e efeitos CRT na tela.
-[jogar](https://phantom-collector.netlify.app/) · [código](https://github.com/adamsalves/phantom-collector)
+**[📊 Predict Flow](https://github.com/adamsalves/predict-flow)** — `Python` / `FastAPI` / `Angular` /`TypeScript`
+Churn Intelligence Platform: predição de churn em tempo real com FastAPI + scikit-learn, dashboard Angular e PostgreSQL
+[código](https://github.com/adamsalves/predict-flow)
 
 **[🃏 Vue Planning Poker](https://planningpvoker.netlify.app)** — `Vue 3`
 Planning poker em tempo real para times ágeis: mesa interativa com votação ao vivo via WebSockets, baralhos customizáveis, estatísticas de consenso e histórico com gráficos.
